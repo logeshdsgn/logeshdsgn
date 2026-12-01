@@ -30,8 +30,8 @@
 </p>
 <p align="center">
   <picture>
-    <source media="(max-width: 480px)" srcset="./assets/cards/dev/more-projects-gallery-mobile.svg?v=motion-ease-20261201" />
-    <img src="./assets/cards/dev/more-projects-gallery-desktop.svg?v=motion-ease-20261201" width="100%" loading="lazy" alt="Animated More Projects gallery featuring Food Planner, Florenza, Ignite, The Ascent, EduSync, Pallanguzhi, AI Roadmap, Sangamverse, Diskwise, and Through the Reels." />
+    <source media="(max-width: 480px)" srcset="./assets/cards/dev/more-projects-gallery-mobile-v2.svg?v=compact-copy-20261201" />
+    <img src="./assets/cards/dev/more-projects-gallery-desktop-v2.svg?v=compact-copy-20261201" width="100%" loading="lazy" alt="Animated More Projects gallery featuring Food Planner, Florenza, Ignite, The Ascent, EduSync, Pallanguzhi, AI Roadmap, Sangamverse, Diskwise, and Through the Reels." />
   </picture>
 </p>
 <p align="center">
