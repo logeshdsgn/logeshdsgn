@@ -17,7 +17,18 @@
   </picture>
 </p>
 
-## Projects
+<h2 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-projects-heading-dark-v2.svg" />
+    <img src="./assets/featured-projects-heading-light-v2.svg" alt="FEATURED PROJECTS" width="100%" />
+  </picture>
+</h2>
+
+<p align="center">
+  <a href="https://logeshdsgn.github.io/prompt_mania/"><img src="./assets/cards/prompt-mania.svg" width="174" alt="Prompt Mania: curated prompt engineering framework library" /></a>   <a href="https://nazhigai.vercel.app"><img src="./assets/cards/tamil-clock.svg" width="174" alt="Tamil Clock: interactive Tamilakam-inspired clock" /></a>   <img src="./assets/cards/ram-radio.svg" width="174" alt="RAM Radio: in development" />   <img src="./assets/cards/cricket-dynasty.svg" width="174" alt="Cricket Dynasty: in development" /> <img src="./assets/cards/kuralverse.svg" width="174" alt="Kuralverse: in development" />   <a href="#user-content-more-projects"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/cards/locked.svg" /><img src="./assets/cards/locked.gif" width="174" loading="lazy" alt="Jump to the More Projects gallery" /></picture></a>
+</p>
+
+## More Projects
 
 <p align="center">
   <img src="./assets/cards/dev/food-planner.svg" width="32%" alt="Food Planner" />
