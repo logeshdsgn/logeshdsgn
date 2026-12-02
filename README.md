@@ -23,15 +23,14 @@
     <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/tech-stack-light-mobile-v2.svg?v=3b4283c99895c15a366302f8993ed55a5d20ef91" />
     <img src="./assets/tech-stack-desktop-compact.svg?v=fit-screen-v1" alt="Animated retro tech stack" />
   </picture>
-  <br /><br />
 </p>
 
-<p align="center">
+<h3 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-projects-heading-dark-v2.svg" />
     <img src="./assets/featured-projects-heading-light-v2.svg" alt="FEATURED PROJECTS" width="100%" />
   </picture>
-</p>
+</h3>
 
 <!-- Keep the 4x3 Featured Projects grid at twelve cards; More Projects follows it. -->
 <p align="center">
