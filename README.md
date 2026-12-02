@@ -23,7 +23,7 @@
     <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/tech-stack-light-mobile-v2.svg?v=3b4283c99895c15a366302f8993ed55a5d20ef91" />
     <img src="./assets/tech-stack-desktop-compact.svg?v=fit-screen-v1" alt="Animated retro tech stack" />
   </picture>
-  <br />
+  <br /><br />
 </p>
 
 <p align="center">
