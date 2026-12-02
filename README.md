@@ -17,13 +17,13 @@
     <img src="./assets/arcade-lines-light-v1.gif?v=5a37b2873013" width="72%" alt="Building creative experiences through AI, 3D &amp; digital design. Exploring where imagination meets technology." />
   </picture>
 </div>
-<div align="center">
+<p align="center">
   <picture>
     <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark-mobile-v2.svg?v=085697a1ffcc74691524f75f0b51f9d196b6c9ab" />
     <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/tech-stack-light-mobile-v2.svg?v=3b4283c99895c15a366302f8993ed55a5d20ef91" />
     <img src="./assets/tech-stack-desktop-compact.svg?v=fit-screen-v1" alt="Animated retro tech stack" />
   </picture>
-</div>
+</p>
 
 <div align="center">
   <picture>
