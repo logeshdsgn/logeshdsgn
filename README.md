@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devilzzz-lab/devilzzz-lab/main/assets/mario-pixel-room.gif"
-       width="600"
-       alt="Mario Pixel Room" />
+  <img src="./assets/pixel-arcade-room-banner-v6.gif"
+       width="100%"
+       alt="Animated pixel-art gaming room banner with retro shelves, consoles, and a Press Start arcade cabinet." />
 </p>
 
 <h1 align="center"><img src="./assets/arcade-heading.gif?v=e26c02f7" alt="⟁ Hello, World!" /></h1>
