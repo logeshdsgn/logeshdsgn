@@ -1,22 +1,31 @@
 <p align="center">
-  <img src="./assets/pixel-arcade-room-banner-v6.gif"
-       width="100%"
+  <img src="./assets/pixel-arcade-room-banner-v7.gif?v=muted-rack-v1"
+       width="86%"
        alt="Animated pixel-art gaming room banner with retro shelves, consoles, and a Press Start arcade cabinet." />
 </p>
 
-<h1 align="center"><img src="./assets/arcade-heading.gif?v=e26c02f7" alt="⟁ Hello, World!" /></h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-heading.gif?v=e26c02f7" />
+    <img src="./assets/arcade-heading-light-v1.gif?v=4abdc56c793b" width="80%" alt="? Hello, World!" />
+  </picture>
+</h1>
 
 <p align="center">
-  <img src="./assets/arcade-lines.gif?v=c4548326" alt="Building creative experiences through AI, 3D &amp; digital design. Exploring where imagination meets technology." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-lines.gif?v=c4548326" />
+    <img src="./assets/arcade-lines-light-v1.gif?v=5a37b2873013" width="90%" alt="Building creative experiences through AI, 3D &amp; digital design. Exploring where imagination meets technology." />
+  </picture>
 </p>
 <p align="center">
   <picture>
     <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark-mobile-v2.svg?v=085697a1ffcc74691524f75f0b51f9d196b6c9ab" />
     <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/tech-stack-light-mobile-v2.svg?v=3b4283c99895c15a366302f8993ed55a5d20ef91" />
-    <img src="./assets/tech-stack-desktop.svg?v=ecec895fda71dff225940e3312b0b2ae0f058567" width="100%" alt="Animated retro tech stack" />
+    <source media="(min-width: 481px) and (prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg?v=desktop-dark-v1" />
+    <source media="(min-width: 481px) and (prefers-color-scheme: light)" srcset="./assets/tech-stack-light-desktop-v2.svg?v=ef4797fa9cad" />
+    <img src="./assets/tech-stack-light-desktop-v2.svg" width="92%" alt="Animated retro tech stack" />
   </picture>
 </p>
-
 <h2 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-projects-heading-dark-v2.svg" />
