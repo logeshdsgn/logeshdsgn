@@ -25,14 +25,18 @@
   </picture>
 </div>
 
-## More Projects
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-projects-heading-dark-v2.svg" />
+    <img src="./assets/featured-projects-heading-light-v2.svg" alt="FEATURED PROJECTS" width="100%" />
+  </picture>
+</div>
 
 <!-- Keep the 4x3 Featured Projects grid at twelve cards; More Projects follows it. -->
 <p align="center">
-  <a href="https://logeshdsgn.github.io/prompt_mania/"><img src="./assets/cards/prompt-mania.svg" width="174" alt="Prompt Mania: curated prompt engineering framework library" /></a>   <a href="https://nazhigai.vercel.app"><img src="./assets/cards/tamil-clock.svg" width="174" alt="Tamil Clock: interactive Tamilakam-inspired clock" /></a>   <img src="./assets/cards/ram-radio.svg" width="174" alt="RAM Radio: in development" />   <img src="./assets/cards/cricket-dynasty.svg" width="174" alt="Cricket Dynasty: in development" /> <img src="./assets/cards/kuralverse.svg" width="174" alt="Kuralverse: in development" />   <img src="./assets/cards/us.svg" width="174" alt="US: couple-focused clock and relationship experience; final tweaks in progress" />   <img src="./assets/cards/intus.svg" width="174" alt="Intus: investment and business management dashboard; final tweaks in progress" />   <img src="./assets/cards/biogiant.svg" width="174" alt="BioGiant: explore Earth's biodiversity, species and ecosystems; final tweaks in progress" /> <img src="./assets/cards/zvingo.svg" width="174" alt="Zvingo: a little charm that swings on your screen; final tweaks in progress" />   <img src="./assets/cards/parambara.svg" width="174" alt="Parambara: digital family tree platform; final tweaks in progress" />   <img src="./assets/cards/homevault.svg" width="174" alt="HomeVault: home organizer; up next" />   <a href="#user-content-more-projects-gallery"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/cards/locked.svg" /><img src="./assets/cards/locked.gif" width="174" loading="lazy" alt="Jump to the More Projects gallery" /></picture></a>
+  <a href="https://logeshdsgn.github.io/prompt_mania/"><img src="./assets/cards/prompt-mania.svg" width="174" alt="Prompt Mania: curated prompt engineering framework library" /></a>   <a href="https://nazhigai.vercel.app"><img src="./assets/cards/tamil-clock.svg" width="174" alt="Tamil Clock: interactive Tamilakam-inspired clock" /></a>   <img src="./assets/cards/ram-radio.svg" width="174" alt="RAM Radio: in development" />   <img src="./assets/cards/cricket-dynasty.svg" width="174" alt="Cricket Dynasty: in development" /> <img src="./assets/cards/kuralverse.svg" width="174" alt="Kuralverse: in development" />   <img src="./assets/cards/us.svg" width="174" alt="US: couple-focused clock and relationship experience; final tweaks in progress" />   <img src="./assets/cards/intus.svg" width="174" alt="Intus: investment and business management dashboard; final tweaks in progress" />   <img src="./assets/cards/biogiant.svg" width="174" alt="BioGiant: explore Earth's biodiversity, species and ecosystems; final tweaks in progress" /> <img src="./assets/cards/zvingo.svg" width="174" alt="Zvingo: a little charm that swings on your screen; final tweaks in progress" />   <img src="./assets/cards/parambara.svg" width="174" alt="Parambara: digital family tree platform; final tweaks in progress" />   <img src="./assets/cards/homevault.svg" width="174" alt="HomeVault: home organizer; up next" />   <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/cards/locked.svg" /><img src="./assets/cards/locked.gif" width="174" loading="lazy" alt="More Projects gallery preview" /></picture>
 </p>
 
-## More Projects Gallery
 
 <p align="center">
   <picture>
